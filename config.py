@@ -1433,6 +1433,22 @@ MODELS: Dict[str, Dict[str, Any]] = {
         'api_available': True,
         'speed': 'medium',
         'website': 'https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5/?utm_source=chatgpt.com', 
+    },
+    'model-092': {
+        'name': 'MidJourney v9',
+        'filename': 'midjourneyv9',
+        'video_url': 'https://www.youtube.com/@pinterzsoltai',
+        'open_source': True,
+        'provider': 'MidJourney',
+        'release_date': '2026-12-09',
+        'type': 'image-generation',
+        'tags': ['general', 'photorealistic'],
+        'max_resolution': '2048x2048',
+        'pricing': 'Subscription',
+        'min_api_price_per_image': 0.0,
+        'api_available': False,
+        'speed': 'fast',
+        'website': 'https://www.midjourney.com/updates/version-9', 
     }
 }
 
