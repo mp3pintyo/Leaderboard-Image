@@ -292,7 +292,7 @@ az átírt cím.
 - Alibaba: Qwen-Image-2.1
 - MOSS-Image-SFT
 - Bytedance: Seedream 5.5
-- MidJourney v9
+- Midjourney v9
 
 ## 🗄️ Adatbázis
 
