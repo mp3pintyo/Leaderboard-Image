@@ -1450,7 +1450,7 @@ MODELS: Dict[str, Dict[str, Any]] = {
         'website': 'https://www.midjourney.com/updates/version-9', 
     }, 'model-093': {
         'name': 'FLUX 3.1 Image 2k Quality',
-        'filename': 'flux-3-1-image',
+        'filename': 'flux-3-1-image-2k',
         'video_url': 'https://www.youtube.com/@pinterzsoltai',
         'open_source': False,
         'provider': 'Black Forest Labs',
