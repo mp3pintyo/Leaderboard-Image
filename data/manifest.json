@@ -260,6 +260,10 @@
       "file": "midjourneyv8alpha.png",
       "key": "img/b496b8c98556af8a7e145928d16a199a7a69ea9b"
     },
+    "midjourneyv9": {
+      "file": "midjourneyv9.png",
+      "key": "img/e7b29bf0a88f1e9f1698a809f25147e0d58a99c8"
+    },
     "moss-image-sft": {
       "file": "moss-image-sft.png",
       "key": "img/045df04abbccb657d93f994f99faddf64c86a9d6"
@@ -658,6 +662,10 @@
       "file": "midjourneyv8alpha.png",
       "key": "img/93fa9175b922bd4f2be0af04fbd45572e31003d9"
     },
+    "midjourneyv9": {
+      "file": "midjourneyv9.png",
+      "key": "img/a040d41f06361de2dffa3763930b66b3bbca21ed"
+    },
     "moss-image-sft": {
       "file": "moss-image-sft.png",
       "key": "img/6524b8bd6c28cf4bbb4dc7ce005e5182be5a114a"
@@ -1028,6 +1036,10 @@
       "file": "midjourneyv8alpha.png",
       "key": "img/5d3e321a099fe2147f64ec307c7ee4e42473fa6e"
     },
+    "midjourneyv9": {
+      "file": "midjourneyv9.png",
+      "key": "img/5f94546ace80f916554a0598e4a28f5799bfae7b"
+    },
     "moss-image-sft": {
       "file": "moss-image-sft.png",
       "key": "img/d1c3571cd62dd6d074e57cdfa8bd97bfa34abf45"
@@ -1397,6 +1409,10 @@
     "midjourneyv8alpha": {
       "file": "midjourneyv8alpha.png",
       "key": "img/022960378be560981dd653d7fe2b2d7fb76629db"
+    },
+    "midjourneyv9": {
+      "file": "midjourneyv9.png",
+      "key": "img/f0ea12d5098c4ea818e02233b9822bff42190dca"
     },
     "moss-image-sft": {
       "file": "moss-image-sft.png",
@@ -1772,6 +1788,10 @@
       "file": "midjourneyv8alpha.png",
       "key": "img/64a8219d5017326774e7a7834e86627ae2334992"
     },
+    "midjourneyv9": {
+      "file": "midjourneyv9.png",
+      "key": "img/7c24ef48f5cd5e0125f58066c80c0028822c511e"
+    },
     "moss-image-sft": {
       "file": "moss-image-sft.png",
       "key": "img/3b214743a1840630a1d6e2ff35f03d5c431b374a"
@@ -2138,6 +2158,10 @@
       "file": "midjourneyv8alpha.png",
       "key": "img/c7d956f661ee77a8f90e365bfdc8b2330fdfdbe4"
     },
+    "midjourneyv9": {
+      "file": "midjourneyv9.png",
+      "key": "img/ccf0f58ef0ee6c250dfdb53e6f5caf8dabc9102b"
+    },
     "moss-image-sft": {
       "file": "moss-image-sft.png",
       "key": "img/0b2fec95c3e7bb73ad0439ccc64b89078d9c768d"
@@ -2503,6 +2527,10 @@
     "midjourneyv8alpha": {
       "file": "midjourneyv8alpha.png",
       "key": "img/5e7186ed0b881a4f448e1815995e42ebd515f684"
+    },
+    "midjourneyv9": {
+      "file": "midjourneyv9.png",
+      "key": "img/58dfa1b165a250cd5222f596133158f307244748"
     },
     "moss-image-sft": {
       "file": "moss-image-sft.png",
@@ -2874,6 +2902,10 @@
       "file": "midjourneyv8alpha.png",
       "key": "img/b9ee9eb00b4a182f8e12d66b70b26153236bfbf2"
     },
+    "midjourneyv9": {
+      "file": "midjourneyv9.png",
+      "key": "img/7ba199aee0b46f104eec39db1184c5367678dabe"
+    },
     "moss-image-sft": {
       "file": "moss-image-sft.png",
       "key": "img/f4fa4a4d8143e5ce917680131b6f5f1e3f679d92"
@@ -3243,6 +3275,10 @@
     "midjourneyv8alpha": {
       "file": "midjourneyv8alpha.png",
       "key": "img/cecc31821cf461f86d6af2bdfe16314789db149a"
+    },
+    "midjourneyv9": {
+      "file": "midjourneyv9.png",
+      "key": "img/8fbd974f6f17fa8741fd3aa9ffd48151c7a9131c"
     },
     "moss-image-sft": {
       "file": "moss-image-sft.png",
@@ -3614,6 +3650,10 @@
       "file": "midjourneyv8alpha.png",
       "key": "img/95d9e2b674bad5968c10593d5bc81c83d57af9bd"
     },
+    "midjourneyv9": {
+      "file": "midjourneyv9.png",
+      "key": "img/8d37b105276bfc1bfa222853a6199a5f2c2fe339"
+    },
     "moss-image-sft": {
       "file": "moss-image-sft.png",
       "key": "img/bcdab19c0e27565ed24b82439df8f61a3472d99d"
@@ -3983,6 +4023,10 @@
     "midjourneyv8alpha": {
       "file": "midjourneyv8alpha.png",
       "key": "img/41ed7eb965aeb469f89a65472cc8de523741ecbe"
+    },
+    "midjourneyv9": {
+      "file": "midjourneyv9.png",
+      "key": "img/47d7aa38632c970eb997816cbc9a9ba77a81da22"
     },
     "moss-image-sft": {
       "file": "moss-image-sft.png",
@@ -4357,6 +4401,10 @@
     "midjourneyv8alpha": {
       "file": "midjourneyv8alpha.png",
       "key": "img/33a58f406c5a946fd65f92f0082c017165898f5a"
+    },
+    "midjourneyv9": {
+      "file": "midjourneyv9.png",
+      "key": "img/2d81ca02c39ea3c833bf08465484bb3a0e1738b1"
     },
     "moss-image-sft": {
       "file": "moss-image-sft.png",
