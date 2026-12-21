@@ -293,6 +293,7 @@ az átírt cím.
 - MOSS-Image-SFT
 - Bytedance: Seedream 5.5
 - Midjourney v9
+- Black Forest Labs: FLUX 3.1 Image 2k Quality
 
 ## 🗄️ Adatbázis
 

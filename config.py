@@ -1389,7 +1389,7 @@ MODELS: Dict[str, Dict[str, Any]] = {
     'model-089': {
         'name': 'Qwen-Image 2.1',
         'filename': 'qwen-image-2.1',
-        'video_url': 'https://www.youtube.com/@pinterzsoltai',
+        'video_url': 'https://youtu.be/BiEiMROCr-E',
         'open_source': True,
         'provider': 'Alibaba Cloud',
         'release_date': '2026-09-20',
@@ -1405,7 +1405,7 @@ MODELS: Dict[str, Dict[str, Any]] = {
     'model-090': {
         'name': 'MOSS-Image-SFT',
         'filename': 'moss-image-sft',
-        'video_url': 'https://www.youtube.com/@pinterzsoltai',
+        'video_url': 'https://youtu.be/zjjFqw6UnHo',
         'open_source': True,
         'provider': 'OpenMOSS',
         'release_date': '2026-10-16',
@@ -1421,7 +1421,7 @@ MODELS: Dict[str, Dict[str, Any]] = {
     'model-091': {
         'name': 'Seedream 5.5',
         'filename': 'seedream-5-5',
-        'video_url': 'https://www.youtube.com/@pinterzsoltai',
+        'video_url': 'https://youtu.be/5unpg8VD8pc',
         'open_source': False,
         'provider': 'Bytedance',
         'release_date': '2026-11-09',
@@ -1437,7 +1437,7 @@ MODELS: Dict[str, Dict[str, Any]] = {
     'model-092': {
         'name': 'v9',
         'filename': 'midjourneyv9',
-        'video_url': 'https://www.youtube.com/@pinterzsoltai',
+        'video_url': 'https://youtu.be/jQ9V-Eq2dzA',
         'open_source': False,
         'provider': 'Midjourney',
         'release_date': '2026-12-09',
@@ -1448,6 +1448,21 @@ MODELS: Dict[str, Dict[str, Any]] = {
         'api_available': False,
         'speed': 'fast',
         'website': 'https://www.midjourney.com/updates/version-9', 
+    }, 'model-093': {
+        'name': 'FLUX 3.1 Image 2k Quality',
+        'filename': 'flux-3-1-image',
+        'video_url': 'https://www.youtube.com/@pinterzsoltai',
+        'open_source': False,
+        'provider': 'Black Forest Labs',
+        'release_date': '2026-12-03',
+        'type': 'image-generation',
+        'tags': ['general', 'photorealistic'],
+        'max_resolution': '2048x2048',
+        'pricing': '$0.06/image',
+        'min_api_price_per_image': 0.06,
+        'api_available': True,
+        'speed': 'medium',
+        'website': 'https://bfl.ai/blog/flux-3-1', 
     }
 }
 
